@@ -1,4 +1,78 @@
-# Appointment & Queue Management System
+<!-- CARE-QUEUE-SHOWCASE:START -->
+
+<div align="center">
+  <h1>&#127973; CARE QUEUE</h1>
+  <h3>Appointment &amp; Queue Management System</h3>
+  <p><strong>A modern full-stack platform for appointment booking and live queue management.</strong></p>
+  <p>
+    &#128197; Appointment Booking &nbsp; | &nbsp;
+    &#128276; Live Queue &nbsp; | &nbsp;
+    &#128274; Role-Based Access
+  </p>
+  <p>
+    <code>React</code> &nbsp;
+    <code>TypeScript</code> &nbsp;
+    <code>Express</code> &nbsp;
+    <code>PostgreSQL</code> &nbsp;
+    <code>Vitest</code>
+  </p>
+</div>
+
+---
+
+<h2 align="center">&#10024; APPLICATION SHOWCASE</h2>
+
+<table>
+  <tr>
+    <th colspan="2">&#128202; Admin Dashboard</th>
+    <th>&#128276; Live Queue</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="docs/screenshots/admin/dashboard.png">
+        <img src="docs/screenshots/admin/dashboard.png" alt="Admin dashboard" width="650">
+      </a>
+    </td>
+    <td align="center">
+      <a href="docs/screenshots/staff/queue.png">
+        <img src="docs/screenshots/staff/queue.png" alt="Live queue management" width="320">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <th>&#128197; Appointments</th>
+    <th>&#128194; Services</th>
+    <th>&#128101; User Management</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="docs/screenshots/admin/appointments.png">
+        <img src="docs/screenshots/admin/appointments.png" alt="Appointment management" width="320">
+      </a>
+    </td>
+    <td align="center">
+      <a href="docs/screenshots/admin/services.png">
+        <img src="docs/screenshots/admin/services.png" alt="Service management" width="320">
+      </a>
+    </td>
+    <td align="center">
+      <a href="docs/screenshots/admin/users.png">
+        <img src="docs/screenshots/admin/users.png" alt="User and role management" width="320">
+      </a>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <h3>Built for Customers, Staff &amp; Administrators</h3>
+  <p><strong>Explore the full application interface and testing evidence.</strong></p>
+  <p><a href="docs/screenshots/">&#128248; View All 15 Application Screenshots</a></p>
+  <sub>Real application screenshots. Select any image to view the original.</sub>
+</div>
+
+---
+
+<!-- CARE-QUEUE-SHOWCASE:END -->
 
 ## 1. Project Overview
 
