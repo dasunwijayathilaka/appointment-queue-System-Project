@@ -1,0 +1,19 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+seeds/*.local.txt
+uploads/
+.server.pid
+
+
+# Project 04 - private local configuration
+/.env
+/.env.local
+/.env.test
+/.env.production
+/.env.*.local
